@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --app-background: #070e15;
+  --app-surface: #0f172a;
+  --app-elevated: #1e293b;
+  --app-text: #f1f5f9;
+  --app-muted: #94a3b8;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --app-background: #f1f5f9;
+  --app-surface: #ffffff;
+  --app-elevated: #e2e8f0;
+  --app-text: #0f172a;
+  --app-muted: #475569;
+}
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    height: auto;
+  }
+
+  ul { list-style: none; color: white; }
+  h1, h2, h3, h4, h5, h6 { color: white; }
+  a { text-decoration: none; color: white; }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+html {
+  background-color: var(--app-background);
+}
+
+body { background-color: var(--app-background); color: var(--app-text); transition: background-color 180ms ease, color 180ms ease; }
+
+[data-theme="light"] .App:not(.auth-app) { background: var(--app-background); }
+[data-theme="light"] .RightBar,
+[data-theme="light"] .Nav,
+[data-theme="light"] .Categories { background: var(--app-surface); border-color: #cbd5e1; }
+[data-theme="light"] .MyTask { border-color: #cbd5e1; background: var(--app-surface); }
+[data-theme="light"] .Nav .navlogo h1,
+[data-theme="light"] .Navigation a,
+[data-theme="light"] .Categories h2,
+[data-theme="light"] .category-filter,
+[data-theme="light"] .nav-account span { color: #0f172a; }
+[data-theme="light"] .app-page .bg-slate-900,
+[data-theme="light"] .app-page .bg-slate-950,
+[data-theme="light"] .app-page .bg-slate-950\/50,
+[data-theme="light"] .app-page .bg-slate-800\/70,
+[data-theme="light"] .app-page .bg-slate-800 { background-color: var(--app-surface); }
+[data-theme="light"] .app-page :is(h1, h2, h3),
+[data-theme="light"] .app-page .text-slate-100,
+[data-theme="light"] .app-page .text-slate-200,
+[data-theme="light"] .app-page .text-slate-300:not(button) { color: #0f172a; }
+[data-theme="light"] .app-page .text-slate-400,
+[data-theme="light"] .app-page .text-slate-500 { color: #475569; }
+[data-theme="light"] .app-page .border-slate-700,
+[data-theme="light"] .app-page .border-slate-800 { border-color: #cbd5e1; }
+[data-theme="light"] .expense-card { border-color: #cbd5e1; background: #fff; color: #0f172a; }
+[data-theme="light"] .expense-card h3 { color: #0f172a; }
+[data-theme="light"] .app-page :is(input, select, textarea) { color: #0f172a; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}

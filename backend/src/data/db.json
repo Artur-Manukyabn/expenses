@@ -1,0 +1,163 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Artur Manukyan",
+      "email": "artur@example.com",
+      "password": "123456",
+      "ProfileIMG": "",
+      "projects": [],
+      "expenses": [
+        {
+          "id": "1",
+          "title": "Food",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 700,
+          "categoryId": "c1"
+        },
+        {
+          "id": "2",
+          "title": "Shopping",
+          "minValue": 100,
+          "maxValue": 50000,
+          "currentAmount": 1300,
+          "categoryId": null
+        },
+        {
+          "id": "3",
+          "title": "Taxi",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 800,
+          "categoryId": "c2"
+        },
+        {
+          "id": "4",
+          "title": "Expense 1",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 300,
+          "categoryId": null
+        },
+        {
+          "id": "5",
+          "title": "Expense 3",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 300,
+          "categoryId": null
+        },
+        {
+          "id": "6",
+          "title": "klor",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 300,
+          "categoryId": null
+        },
+        {
+          "id": "7",
+          "title": "kaput",
+          "minValue": 100,
+          "maxValue": 500,
+          "currentAmount": 300,
+          "categoryId": null
+        }
+      ],
+      "categories": [
+        {
+          "id": "c1",
+          "name": "Food",
+          "color": "#F97316",
+          "icon": "utensils"
+        },
+        {
+          "id": "c2",
+          "name": "Transport",
+          "color": "#3B82F6",
+          "icon": "car"
+        },
+        {
+          "id": "c3",
+          "name": "Rent",
+          "color": "#8B5CF6",
+          "icon": "home"
+        },
+        {
+          "id": "c4",
+          "name": "Health",
+          "color": "#10B981",
+          "icon": "heart"
+        },
+        {
+          "id": "c5",
+          "name": "Other",
+          "color": "#6B7280",
+          "icon": "tag"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "e2d4620c-74b3-46f2-92eb-d84ec4a1f0f2",
+          "expenseId": "1",
+          "title": "Food",
+          "categoryId": "c1",
+          "amount": 700,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "be83175f-1472-4ea5-9af7-a93bdb56b0f9",
+          "expenseId": "2",
+          "title": "Shopping",
+          "categoryId": null,
+          "amount": 1300,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "229eea52-9012-4a9a-a7c1-92023d911e66",
+          "expenseId": "3",
+          "title": "Taxi",
+          "categoryId": "c2",
+          "amount": 800,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "0bcd6dd1-bb43-4a53-8841-36c64abbe4da",
+          "expenseId": "4",
+          "title": "Expense 1",
+          "categoryId": null,
+          "amount": 300,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "f8d3ba91-6278-475a-a7b6-3ae7d062040a",
+          "expenseId": "5",
+          "title": "Expense 3",
+          "categoryId": null,
+          "amount": 300,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "fe7e790c-e02b-4704-8cd8-71dfba410bb4",
+          "expenseId": "6",
+          "title": "klor",
+          "categoryId": null,
+          "amount": 300,
+          "date": "2026-12-10T20:24:45.076Z"
+        },
+        {
+          "id": "a90a4a18-c690-4d42-b4ca-1b81b5fc8224",
+          "expenseId": "7",
+          "title": "kaput",
+          "categoryId": null,
+          "amount": 300,
+          "date": "2026-12-10T20:24:45.076Z"
+        }
+      ],
+      "monthlyBudget": 60000,
+      "dailyBudget": 2000,
+      "currency": "RUB"
+    }
+  ]
+}

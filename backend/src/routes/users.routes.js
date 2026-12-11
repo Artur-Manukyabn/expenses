@@ -1,0 +1,28 @@
+import { Router } from "express";
+import { createCategory, createExpense, createItem, createTransaction, createUser, deleteCategory, deleteItem, deleteUser, getUser, listCategories, listExpenses, listItems, listTransactions, listUsers, updateCategory, updateExpense, updateItem, updateUser } from "../controllers/users.controller.js";
+import { requireFields } from "../middleware/validate.js";
+
+const router = Router();
+router.get("/", listUsers);
+router.post("/", requireFields(["name", "email", "password"]), createUser);
+router.get("/:id", getUser);
+router.patch("/:id", updateUser);
+router.put("/:id", updateUser);
+router.delete("/:id", deleteUser);
+router.get("/:id/categories", listCategories);
+router.post("/:id/categories", createCategory);
+router.put("/:id/categories/:categoryId", updateCategory);
+router.delete("/:id/categories/:categoryId", deleteCategory);
+router.get("/:id/expenses", listExpenses);
+router.post("/:id/expenses", createExpense);
+router.put("/:id/expenses/:itemId", updateExpense);
+router.patch("/:id/expenses/:itemId", updateExpense);
+router.delete("/:id/expenses/:itemId", deleteItem);
+router.get("/:id/transactions", listTransactions);
+router.post("/:id/transactions", createTransaction);
+router.get("/:id/projects", listItems);
+router.post("/:id/projects", createItem);
+router.put("/:id/projects/:itemId", updateItem);
+router.patch("/:id/projects/:itemId", updateItem);
+router.delete("/:id/projects/:itemId", deleteItem);
+export default router;

@@ -1,0 +1,65 @@
+.statistics-period {
+  position: relative;
+  display: flex;
+  min-height: 44px;
+  align-items: stretch;
+  padding: 4px;
+  overflow: hidden;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #0f172a;
+}
+
+.statistics-period-indicator {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  border-radius: 7px;
+  background: #2563eb;
+  box-shadow: 0 2px 8px rgb(37 99 235 / 30%);
+  pointer-events: none;
+}
+
+.statistics-period-button {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 34px;
+  flex: 1;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #94a3b8;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.statistics-period-button:hover { color: #f8fafc; }
+.statistics-period-button.is-active { color: #fff; }
+.statistics-period-button:focus-visible { outline: 2px solid #93c5fd; outline-offset: -2px; }
+
+.statistics-wheel-stage {
+  position: relative;
+  display: grid;
+  width: 13rem;
+  height: 13rem;
+  place-items: center;
+}
+
+.statistics-wheel {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  width: 13rem;
+  height: 13rem;
+  place-items: center;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statistics-period-button { transition: none; }
+}
